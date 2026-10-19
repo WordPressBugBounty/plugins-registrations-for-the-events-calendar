@@ -6,7 +6,7 @@ Tags: attendee management, event management, RSVP, the events calendar, event re
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 3.2.3
+Stable tag: 3.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,9 @@ Yes. The Pro version supports online payments, offline payments, and flexible pr
 Go to the "Support" tab in the plugin settings and follow the links to support, setup guides, or feature requests.
 
 == Changelog ==
+= 3.2.4 =
+* Tweak: The admin header now uses static positioning so theme and plugin CSS no longer shift it, while the page layout stays the same.
+
 = 3.2.3 =
 * Tweak: CSV export now downloads more reliably instead of reloading the registrations page in some circumstances.
 * Fix: Cancel-by-email no longer reveals whether an address is registered, and cancel-link sends are rate limited.

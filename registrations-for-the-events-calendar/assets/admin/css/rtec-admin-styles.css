@@ -2461,15 +2461,18 @@ button .rtec-spinner-circle {
 }
 
 .rtec-settings-header {
-	position: absolute;
-
+	position: static;
 	box-sizing: border-box;
 	padding: 6px 24px;
+	margin-left: -20px;
 	background: #fff;
 	border-bottom: 1px solid #c3c4c7;
-	top: 0;
-	left: -20px;
 	width: calc(100% + 20px);
+}
+
+/* The bar is in normal flow, so the following wrap no longer needs space reserved under it. */
+.rtec-settings-header ~ .rtec-admin-wrap {
+	padding-top: 0;
 }
 .rtec-settings-header-inner {
 	display: flex;
@@ -2516,11 +2519,8 @@ button .rtec-spinner-circle {
 	margin-top: 30px;
 }
 @media screen and (max-width: 600px) {
-	.rtec-settings-header {
-		position: relative;
-	}
-
-	.rtec-admin-wrap {
+	.rtec-admin-wrap,
+	.rtec-settings-header ~ .rtec-admin-wrap {
 		padding-top: 20px;
 	}
 }

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Registrations for The Events Calendar 3.2.3\n"
+"Project-Id-Version: Registrations for The Events Calendar 3.2.4\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/registrations-for-the-events-calendar\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-06T15:15:18+00:00\n"
+"POT-Creation-Date: 2026-10-19T12:36:23+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: registrations-for-the-events-calendar\n"
@@ -30,7 +30,7 @@ msgstr ""
 
 #. Author of the plugin
 #: registrations-for-the-events-calendar.php
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:791
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:931
 #: includes/form/form-functions.php:931
 msgid "Roundup WP"
 msgstr ""
@@ -114,8 +114,8 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-hidden-event-options.php:143
 #: dist/registrations-for-the-events-calendar/admin-templates/registration-manage-modal/partials/user-info.php:28
 #: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:444
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:997
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1363
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1020
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1387
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:166
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:522
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:526
@@ -150,8 +150,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/reports.php:107
 #: dist/registrations-for-the-events-calendar/admin-templates/latest.php:53
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-reg-table.php:23
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:985
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1086
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1008
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1109
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin-event.php:149
 #: includes/admin/admin-functions.php:1008
 #: includes/admin/admin-functions.php:1109
@@ -172,9 +172,9 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Utils/Defaults.php:96
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Utils/Placeholders.php:40
 #: dist/registrations-for-the-events-calendar/admin-templates/latest.php:54
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:244
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:242
 #: dist/registrations-for-the-events-calendar/admin-templates/registration-manage-modal/partials/related-registrations.php:25
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1090
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1113
 #: dist/registrations-for-the-events-calendar/includes/utils/class-rtec-placeholders.php:49
 #: includes/admin/admin-functions.php:1113
 #: includes/utils/class-rtec-placeholders.php:49
@@ -220,7 +220,7 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-single-thead.php:17
 #: dist/registrations-for-the-events-calendar/admin-templates/registration-manage-modal/partials/submissions-panel.php:37
 #: dist/registrations-for-the-events-calendar/admin-templates/single.php:232
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:993
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1016
 #: includes/admin/admin-functions.php:1016
 msgid "Status"
 msgstr ""
@@ -263,8 +263,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-add-ons.php:1398
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/tec-installer.php:39
 #: dist/registrations-for-the-events-calendar/admin-templates/main.php:80
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1201
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1219
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1225
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1243
 #: includes/admin/admin-functions.php:1225
 #: includes/admin/admin-functions.php:1243
 msgid "Activate"
@@ -496,7 +496,7 @@ msgstr ""
 #: admin-templates/migration-wizard/step-compatibility.php:37
 #: admin-templates/onboarding.php:162
 #: dist/registrations-for-the-events-calendar/admin-templates/migration-wizard/step-compatibility.php:37
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:164
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:162
 msgid "Continue"
 msgstr ""
 
@@ -615,83 +615,83 @@ msgid "Start Migration"
 msgstr ""
 
 #: admin-templates/onboarding.php:22
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:24
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:22
 msgid "Exit Setup"
 msgstr ""
 
 #: admin-templates/onboarding.php:30
 #: admin-templates/partials/onboarding-header.php:14
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:32
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:30
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/onboarding-header.php:14
 msgid "Onboarding progress"
 msgstr ""
 
 #: admin-templates/onboarding.php:43
 #: admin-templates/onboarding.php:54
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:45
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:56
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:43
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:54
 msgid "Welcome to Registrations for The Events Calendar"
 msgstr ""
 
 #: admin-templates/onboarding.php:45
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:47
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:45
 msgid "It looks like you already have The Events Calendar installed."
 msgstr ""
 
 #: admin-templates/onboarding.php:46
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:48
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:46
 msgid "Let's quickly enable registrations so you can start growing your events right away."
 msgstr ""
 
 #: admin-templates/onboarding.php:49
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:51
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:49
 msgid "Continue with Registrations"
 msgstr ""
 
 #: admin-templates/onboarding.php:56
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:58
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:56
 msgid "Registrations adds sign-up forms to events created with The Events Calendar."
 msgstr ""
 
 #: admin-templates/onboarding.php:57
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:59
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:57
 msgid "The Events Calendar is installed but not active. Activate it to continue."
 msgstr ""
 
 #: admin-templates/onboarding.php:74
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:76
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:74
 msgid "Activate and Continue"
 msgstr ""
 
 #: admin-templates/onboarding.php:82
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:84
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:82
 msgid "Install Event Genius and Continue"
 msgstr ""
 
 #: admin-templates/onboarding.php:83
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:85
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:83
 msgid "Install The Events Calendar and Continue"
 msgstr ""
 
 #: admin-templates/onboarding.php:87
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:89
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:87
 msgid "How would you like to manage events?"
 msgstr ""
 
 #: admin-templates/onboarding.php:88
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:90
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:88
 msgid "Choose the event setup that fits your site."
 msgstr ""
 
 #: admin-templates/onboarding.php:92
 #: admin-templates/onboarding.php:151
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:94
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:153
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:92
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:151
 msgid "Recommended"
 msgstr ""
 
 #: admin-templates/onboarding.php:98
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:100
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:98
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:2561
 #: dist/registrations-for-the-events-calendar/includes/migration/class-rtec-migration-wizard.php:262
 #: includes/admin/class-rtec-admin.php:2561
@@ -700,114 +700,114 @@ msgid "Event Genius"
 msgstr ""
 
 #: admin-templates/onboarding.php:99
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:101
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:99
 msgid "All-in-one event management and registration."
 msgstr ""
 
 #: admin-templates/onboarding.php:100
 #: admin-templates/onboarding.php:119
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:102
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:121
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:100
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:119
 msgid "From the creators of Registrations for The Events Calendar."
 msgstr ""
 
 #: admin-templates/onboarding.php:104
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:106
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:104
 msgid "One plugin setup"
 msgstr ""
 
 #: admin-templates/onboarding.php:105
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:107
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:105
 msgid "Built-in registrations"
 msgstr ""
 
 #: admin-templates/onboarding.php:106
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:108
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:106
 msgid "Recurring events included"
 msgstr ""
 
 #: admin-templates/onboarding.php:108
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:110
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:108
 msgid "Best for most new event sites"
 msgstr ""
 
 #: admin-templates/onboarding.php:117
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:119
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:117
 msgid "The Events Calendar + Registrations"
 msgstr ""
 
 #: admin-templates/onboarding.php:118
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:120
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:118
 msgid "Use The Events Calendar with this plugin."
 msgstr ""
 
 #: admin-templates/onboarding.php:123
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:125
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:123
 msgid "Separate event and registration plugins"
 msgstr ""
 
 #: admin-templates/onboarding.php:124
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:126
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:124
 msgid "Good for existing TEC users"
 msgstr ""
 
 #: admin-templates/onboarding.php:125
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:127
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:125
 msgid "Large add-on ecosystem"
 msgstr ""
 
 #: admin-templates/onboarding.php:127
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:129
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:127
 msgid "Best if you already want The Events Calendar"
 msgstr ""
 
 #: admin-templates/onboarding.php:138
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:140
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:138
 msgid "Registrations for The Events Calendar will be replaced by Event Genius."
 msgstr ""
 
 #: admin-templates/onboarding.php:146
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:148
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:146
 msgid "How should registrations be enabled?"
 msgstr ""
 
 #: admin-templates/onboarding.php:147
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:149
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:147
 msgid "Choose how you'd like registration forms to appear on your events."
 msgstr ""
 
 #: admin-templates/onboarding.php:151
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:153
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:151
 msgid "Enable registrations on all future events"
 msgstr ""
 
 #: admin-templates/onboarding.php:152
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:154
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:152
 msgid "New events will automatically accept registrations."
 msgstr ""
 
 #: admin-templates/onboarding.php:156
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:158
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:156
 msgid "Enable registrations only on selected events"
 msgstr ""
 
 #: admin-templates/onboarding.php:157
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:159
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:157
 msgid "Choose which events should accept registrations."
 msgstr ""
 
 #: admin-templates/onboarding.php:172
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:174
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:172
 msgid "Create Your First Event"
 msgstr ""
 
 #: admin-templates/onboarding.php:173
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:175
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:173
 msgid "You're almost ready."
 msgstr ""
 
 #: admin-templates/onboarding.php:174
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:176
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:174
 msgid "Let's publish a simple event so you can see how registrations work in action."
 msgstr ""
 
@@ -815,7 +815,7 @@ msgstr ""
 #: admin-templates/partials/registrations-list-view.php:11
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/registrations-list-view.php:10
 #: context/registrations-for-the-events-calendar-pro/inc/class-rtec-email.php:683
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:184
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:182
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-list-view.php:11
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:349
 #: includes/class-rtec-email.php:349
@@ -823,116 +823,116 @@ msgid "Title"
 msgstr ""
 
 #: admin-templates/onboarding.php:183
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:185
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:183
 #: dist/registrations-for-the-events-calendar/includes/onboarding/class-rtec-onboarding.php:735
 #: includes/onboarding/class-rtec-onboarding.php:735
 msgid "My Test Event"
 msgstr ""
 
 #: admin-templates/onboarding.php:186
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:188
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:186
 msgid "Start date"
 msgstr ""
 
 #: admin-templates/onboarding.php:193
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:195
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:193
 msgid "End date"
 msgstr ""
 
 #: admin-templates/onboarding.php:199
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:201
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:199
 msgid "You can add more details anytime after publishing."
 msgstr ""
 
 #: admin-templates/onboarding.php:203
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:205
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:203
 msgid "Create Event and Continue"
 msgstr ""
 
 #: admin-templates/onboarding.php:212
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:214
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:212
 msgid "Registrations Are Live!"
 msgstr ""
 
 #: admin-templates/onboarding.php:213
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:215
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:213
 msgid "Your event is now accepting registrations."
 msgstr ""
 
 #: admin-templates/onboarding.php:215
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:217
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:215
 msgid "Visitors will see a registration form on the event page"
 msgstr ""
 
 #: admin-templates/onboarding.php:216
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:218
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:216
 msgid "They will receive a confirmation email"
 msgstr ""
 
 #: admin-templates/onboarding.php:217
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:219
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:217
 msgid "They will be added to your attendee list"
 msgstr ""
 
 #: admin-templates/onboarding.php:221
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:223
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:221
 msgid "View Event Page"
 msgstr ""
 
 #: admin-templates/onboarding.php:224
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:226
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:224
 msgid "Open your event page to see the registration form and submit a test entry."
 msgstr ""
 
 #: admin-templates/onboarding.php:225
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:227
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:225
 msgid "Other actions"
 msgstr ""
 
 #: admin-templates/onboarding.php:227
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:229
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:227
 msgid "Manage Attendees"
 msgstr ""
 
 #: admin-templates/onboarding.php:228
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:230
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:228
 msgid "Close Wizard"
 msgstr ""
 
 #: admin-templates/onboarding.php:231
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:233
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:231
 msgid "Want to collect payments, export reports, or customize workflows?"
 msgstr ""
 
 #: admin-templates/onboarding.php:232
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:234
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:232
 msgid "Learn about Pro features"
 msgstr ""
 
 #: admin-templates/onboarding.php:239
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:241
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:239
 msgid "Select an event"
 msgstr ""
 
 #: admin-templates/onboarding.php:240
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:242
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:240
 msgid "Choose a future event to enable registrations."
 msgstr ""
 
 #: admin-templates/onboarding.php:244
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:246
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:244
 msgid "— Select —"
 msgstr ""
 
 #: admin-templates/onboarding.php:253
 #: admin-templates/partials/registrations-pagination.php:15
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:255
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:253
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-pagination.php:15
 msgid "Back"
 msgstr ""
 
 #: admin-templates/onboarding.php:257
-#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:259
+#: dist/registrations-for-the-events-calendar/admin-templates/onboarding.php:257
 msgid "Enable & Continue"
 msgstr ""
 
@@ -1098,7 +1098,7 @@ msgstr ""
 #: admin-templates/partials/modals/upsell.php:55
 #: admin-templates/whats-new-3-0.php:240
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/modals/upsell.php:55
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:232
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:240
 #: dist/registrations-for-the-events-calendar/includes/admin/services/class-rtec-upsell-service.php:89
 #: includes/admin/services/class-rtec-upsell-service.php:89
 msgid "Upgrade to Pro"
@@ -1280,7 +1280,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/event-id-changes-table.php:182
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/registrations-list-view.php:11
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-list-view.php:12
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1091
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1114
 #: includes/admin/admin-functions.php:1114
 msgid "Start Date"
 msgstr ""
@@ -1336,7 +1336,7 @@ msgstr ""
 #: admin-templates/partials/registrations-main-column.php:33
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/registrations-main-column.php:34
 #: dist/registrations-for-the-events-calendar/admin-templates/partials/registrations-main-column.php:33
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1107
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1130
 #: includes/admin/admin-functions.php:1130
 msgid "New registration"
 msgstr ""
@@ -1685,7 +1685,7 @@ msgstr ""
 #: admin-templates/rtec-content-modal/shell.php:9
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/rtec-content-modal/shell.php:16
 #: dist/registrations-for-the-events-calendar/admin-templates/rtec-content-modal/shell.php:9
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1212
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1236
 #: includes/admin/admin-functions.php:1236
 msgid "Close"
 msgstr ""
@@ -1733,7 +1733,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/message-history.php:131
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:184
 #: dist/registrations-for-the-events-calendar/admin-templates/single.php:150
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1203
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1227
 #: includes/admin/admin-functions.php:1227
 msgid "Active"
 msgstr ""
@@ -1781,8 +1781,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/message-history.php:172
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/my-registrations.php:180
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:264
-#: dist/registrations-for-the-events-calendar/admin-templates/single.php:367
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1128
+#: dist/registrations-for-the-events-calendar/admin-templates/single.php:368
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1152
 #: includes/admin/admin-functions.php:1152
 msgid "Export (.csv)"
 msgstr ""
@@ -1790,14 +1790,14 @@ msgstr ""
 #: admin-templates/single.php:371
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/message-history.php:163
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:244
-#: dist/registrations-for-the-events-calendar/admin-templates/single.php:370
+#: dist/registrations-for-the-events-calendar/admin-templates/single.php:371
 msgid "Confirm Selected"
 msgstr ""
 
 #: admin-templates/single.php:372
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:135
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:253
-#: dist/registrations-for-the-events-calendar/admin-templates/single.php:371
+#: dist/registrations-for-the-events-calendar/admin-templates/single.php:372
 msgid "Process Waiting List"
 msgstr ""
 
@@ -1805,7 +1805,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/attendance.php:132
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/message-history.php:164
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:255
-#: dist/registrations-for-the-events-calendar/admin-templates/single.php:372
+#: dist/registrations-for-the-events-calendar/admin-templates/single.php:373
 msgid "Email Selected"
 msgstr ""
 
@@ -1813,7 +1813,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/admin-functions.php:3241
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/registration-manage-modal/content-inner.php:194
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/single.php:257
-#: dist/registrations-for-the-events-calendar/admin-templates/single.php:373
+#: dist/registrations-for-the-events-calendar/admin-templates/single.php:374
 msgid "Transfer"
 msgstr ""
 
@@ -1953,134 +1953,134 @@ msgstr ""
 
 #: admin-templates/whats-new-3-0.php:38
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:26
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:30
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:38
 msgid "Major Update"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:39
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:27
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:31
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:39
 msgid "Welcome to RTEC 3.0"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:41
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:33
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:41
 msgid "RTEC 3.0 is a major update focused on making event registrations cleaner, easier to manage, and more powerful."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:46
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:38
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:46
 msgid "Your existing registrations, attendee data, payment settings, and event settings continue to work after updating."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:48
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:40
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:48
 msgid "Your existing registrations, attendee data, and event settings continue to work after updating."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:54
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:38
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:46
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:54
 msgid "Read the full release guide"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:61
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:41
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:53
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:61
 msgid "View payments"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:68
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:60
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:68
 msgid "RTEC 3.0"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:74
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:52
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:66
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:74
 msgid "What's new in RTEC 3.0"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:80
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:56
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:72
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:80
 msgid "Cleaner interface"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:81
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:73
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:81
 msgid "A refreshed admin experience makes it easier to scan registrations, switch views, and find the tools you use most often."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:85
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:61
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:77
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:85
 msgid "Improved registration forms"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:86
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:78
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:86
 msgid "Cleaner, more focused forms help attendees register faster and reduce friction on the front end."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:90
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:66
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:82
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:90
 msgid "Revamped registration management"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:91
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:83
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:91
 msgid "Updated admin screens make it easier to review attendees, adjust statuses, and stay on top of event capacity."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:95
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:71
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:87
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:95
 msgid "Performance and reliability enhancements"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:96
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:88
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:96
 msgid "Behind-the-scenes improvements help registrations feel faster and more dependable across busy event calendars."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:103
 #: admin-templates/whats-new-3-0.php:132
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:76
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:95
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:124
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:103
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:132
 msgid "Improved payments and checkout"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:104
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:96
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:104
 msgid "A smoother checkout flow and clearer payment controls make it easier to run paid events with confidence."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:108
 #: admin-templates/whats-new-3-0.php:137
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:81
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:100
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:129
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:108
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:137
 msgid "Enhanced reporting"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:109
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:101
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:109
 msgid "More flexible filters and exports give you better visibility into registrations and revenue across your events."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:113
 #: admin-templates/whats-new-3-0.php:142
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:86
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:105
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:134
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:113
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:142
 msgid "Better check-in and attendance tools"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:114
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:106
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:114
 msgid "Refined check-in and attendance workflows help keep lines moving and your attendee counts accurate."
 msgstr ""
 
@@ -2088,67 +2088,67 @@ msgstr ""
 #: admin-templates/whats-new-3-0.php:147
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-admin.php:421
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:91
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:110
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:139
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:118
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:147
 msgid "Registration types"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:119
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:111
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:119
 msgid "Use registration types to model multiple venues, tiers, or options within a single event while keeping everything organized."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:128
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:120
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:128
 msgid "Also improved in RTEC Pro"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:133
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:125
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:133
 msgid "Take payments for events with a checkout flow designed to reduce friction and improve conversion."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:138
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:130
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:138
 msgid "Dig deeper into registrations and payments with richer reporting and more useful exports."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:143
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:135
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:143
 msgid "Use improved check-in tools to keep event-day workflows simple while maintaining accurate attendance records."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:148
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:140
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:148
 msgid "Offer multiple options for a single event—such as venues, tiers, or add-ons—without creating separate events."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:157
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:98
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:149
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:157
 msgid "A few names have changed"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:159
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:151
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:159
 msgid "To make things clearer and more consistent, a few labels in the plugin have been updated. Here is how they map to what you already know."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:164
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:102
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:156
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:164
 msgid "Multiple Venues and Tiers"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:166
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:158
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:166
 msgid "Pro"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:169
 #: admin-templates/whats-new-3-0.php:183
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:161
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:175
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:169
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:183
 msgid "now called"
 msgstr ""
 
@@ -2160,23 +2160,23 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-admin.php:2980
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-admin.php:3392
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:104
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:162
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:170
 msgid "Registration Types"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:174
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:166
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:174
 msgid "Registration types group different options for the same event, such as venues, tiers, or categories, into a single, easier-to-manage structure."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:176
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:168
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:176
 msgid "Available in RTEC Pro: registration types group different options for the same event, such as venues, tiers, or categories, into a single, easier-to-manage structure."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:182
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:108
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:174
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:182
 msgid "Unregistered"
 msgstr ""
 
@@ -2188,60 +2188,60 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:110
 #: context/registrations-for-the-events-calendar-pro/inc/helper-functions.php:1500
 #: context/registrations-for-the-events-calendar-pro/inc/helper-functions.php:1522
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:176
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:184
 msgid "Canceled"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:186
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:178
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:186
 msgid "The new Canceled status makes it clearer when a registration was previously active but has been removed from the attendee count."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:195
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:117
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:187
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:195
 msgid "What to do next"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:197
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:189
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:197
 msgid "Here are a few simple checks to confirm everything looks right after updating."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:203
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:123
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:195
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:203
 msgid "View the registration form on the front end"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:205
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:197
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:205
 msgid "Open an upcoming event and submit a quick test registration to confirm the form looks and behaves as expected."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:212
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/whats-new-3-0.php:130
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:204
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:212
 msgid "Try the updated registration management screens"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:214
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:206
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:214
 msgid "Visit the Registrations area in wp-admin to get familiar with the refreshed tables, filters, and status controls."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:223
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:215
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:223
 msgid "Double-check your event and email settings"
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:228
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:220
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:228
 msgid "Review key settings like capacities, deadlines, and confirmation emails so they still match how you want each event to run."
 msgstr ""
 
 #: admin-templates/whats-new-3-0.php:242
-#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:234
+#: dist/registrations-for-the-events-calendar/admin-templates/whats-new-3-0.php:242
 msgid "Add payments, advanced reporting, registration types, and more."
 msgstr ""
 
@@ -3244,8 +3244,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-admin.php:3905
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/my-registrations-main.php:11
 #: context/registrations-for-the-events-calendar-pro/inc/blocks/class-rtec-blocks.php:416
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:931
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:934
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:958
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:961
 #: includes/admin/admin-functions.php:958
 #: includes/admin/admin-functions.php:961
 msgid "My Events"
@@ -3254,7 +3254,7 @@ msgstr ""
 #. Translators: %1$s is the start date, %2$s is the end date, %3$s is the venue title
 #: context/registrations-for-the-events-calendar-pro/inc/admin/admin-functions.php:3674
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/my-registrations.php:103
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:961
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:984
 #: includes/admin/admin-functions.php:984
 #, php-format
 msgid "%1$s to %2$s at %3$s"
@@ -3263,8 +3263,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/admin-functions.php:3711
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:351
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:353
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:989
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1361
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1012
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1385
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:164
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:520
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:524
@@ -3287,8 +3287,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/admin-functions.php:3713
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:358
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:360
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:991
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1362
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1014
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1386
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:165
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:521
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:525
@@ -3323,8 +3323,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/class-rtec-email.php:143
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:379
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:381
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1002
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1364
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1025
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1388
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:167
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:549
 #: dist/registrations-for-the-events-calendar/includes/form/class-rtec-form.php:268
@@ -3354,8 +3354,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/form/class-rtec-form.php:374
 #: context/registrations-for-the-events-calendar-pro/inc/payment/class-rtec-payment.php:266
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Utils/Placeholders.php:69
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1007
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1365
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1030
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1389
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:1734
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:1740
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:557
@@ -3585,7 +3585,7 @@ msgid "License cleared."
 msgstr ""
 
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-add-ons.php:1406
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1204
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1228
 #: includes/admin/admin-functions.php:1228
 msgid "Deactivate"
 msgstr ""
@@ -3679,7 +3679,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/scheduled-messages/class-rtec-scheduler.php:530
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Admin/Services/EmailTemplateModalService.php:378
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Utils/Defaults.php:73
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1211
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1235
 #: includes/admin/admin-functions.php:1235
 msgid "Cancel"
 msgstr ""
@@ -3878,7 +3878,7 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/admin/class-rtec-admin.php:4561
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/create.php:105
 #: context/registrations-for-the-events-calendar-pro/inc/blocks/class-rtec-blocks.php:402
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1275
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1299
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:72
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:73
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:2857
@@ -4588,10 +4588,8 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/form/form-functions.php:1394
 #: context/registrations-for-the-events-calendar-pro/inc/form/form-functions.php:1395
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:659
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:558
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:559
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:659
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:660
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:511
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:512
 #: includes/admin/class-rtec-admin.php:659
 #: includes/form/form-functions.php:511
 #: includes/form/form-functions.php:512
@@ -4615,10 +4613,10 @@ msgstr ""
 #: context/registrations-for-the-events-calendar-pro/inc/form/form-functions.php:1427
 #: context/registrations-for-the-events-calendar-pro/inc/payment/payment-functions.php:993
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:676
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:508
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:509
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:578
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:579
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:748
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:749
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:796
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:797
 #: includes/admin/class-rtec-admin.php:676
 #: includes/form/form-functions.php:748
 #: includes/form/form-functions.php:749
@@ -5641,10 +5639,8 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/includes/class-rtec-email.php:483
 #: dist/registrations-for-the-events-calendar/includes/form/class-rtec-form.php:1046
 #: dist/registrations-for-the-events-calendar/includes/form/class-rtec-form.php:1047
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:531
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:532
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:632
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:633
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:707
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:708
 #: dist/registrations-for-the-events-calendar/includes/utils/class-rtec-templater.php:136
 #: dist/registrations-for-the-events-calendar/includes/utils/class-rtec-templater.php:137
 #: includes/admin/class-rtec-admin.php:693
@@ -6810,8 +6806,8 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:146
 #: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:368
 #: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:369
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:749
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:750
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:889
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:890
 #: dist/registrations-for-the-events-calendar/includes/services/class-rtec-footer-listener-service.php:275
 #: dist/registrations-for-the-events-calendar/includes/services/class-rtec-footer-listener-service.php:276
 #: includes/admin/class-rtec-admin.php:2000
@@ -7317,7 +7313,7 @@ msgstr ""
 
 #: context/registrations-for-the-events-calendar-pro/inc/admin/template-functions.php:97
 #: context/registrations-for-the-events-calendar-pro/Roundupwp/Services/AttendanceService.php:43
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:928
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:1068
 #: dist/registrations-for-the-events-calendar/includes/migration/class-rtec-migration-wizard.php:377
 #: dist/registrations-for-the-events-calendar/includes/onboarding/class-rtec-onboarding.php:710
 #: includes/form/form-functions.php:1068
@@ -8134,7 +8130,7 @@ msgid "A fully featured, immensely popular calendar solution from Modern Tribe."
 msgstr ""
 
 #: context/registrations-for-the-events-calendar-pro/inc/admin/templates/partials/tec-installer.php:53
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1221
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1245
 #: dist/registrations-for-the-events-calendar/includes/migration/class-rtec-migration-wizard.php:365
 #: dist/registrations-for-the-events-calendar/includes/onboarding/class-rtec-onboarding.php:601
 #: includes/admin/admin-functions.php:1245
@@ -11459,107 +11455,107 @@ msgstr ""
 msgid "Heads up! Making changes to a recurring event may cause your registrations to go missing. Export registrations before making changes."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:839
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:869
 #: includes/admin/admin-functions.php:869
 msgid "You do not have permission to export registrations for this event."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1064
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1087
 #: includes/admin/admin-functions.php:1087
 msgid "click to manage"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1123
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1146
 #: includes/admin/admin-functions.php:1146
 msgid "Delete Single"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1124
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1147
 #: includes/admin/admin-functions.php:1147
 msgid "Delete All"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1147
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1171
 #: includes/admin/admin-functions.php:1171
 msgid "No Registrations Found"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1202
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1226
 #: includes/admin/admin-functions.php:1226
 msgid "Activated"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1205
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1229
 #: includes/admin/admin-functions.php:1229
 msgid "Inactive"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1206
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1230
 #: includes/admin/admin-functions.php:1230
 msgid "Install Addon"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1207
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1231
 #: includes/admin/admin-functions.php:1231
 msgid "Could not install addon. Please download from roundupwp.com and install manually."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1208
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1232
 #: includes/admin/admin-functions.php:1232
 msgid "Could not install a plugin. Please visit the Plugins page and search for The Events Calendar to install."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1209
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1233
 #: includes/admin/admin-functions.php:1233
 msgid "Searching Addons"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1214
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1238
 #: includes/admin/admin-functions.php:1238
 msgid "Almost Done"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1215
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1239
 #: includes/admin/admin-functions.php:1239
 msgid "Oops!"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1216
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1240
 #: includes/admin/admin-functions.php:1240
 msgid "OK"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1217
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1241
 #: includes/admin/admin-functions.php:1241
 msgid "Install and Activate"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1218
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1242
 #: includes/admin/admin-functions.php:1242
 msgid "needs to be installed and activated to import its forms. Would you like us to install and activate it for you?"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1220
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1244
 #: includes/admin/admin-functions.php:1244
 msgid "Success! Reloading page."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1240
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1264
 #: includes/admin/admin-functions.php:1264
 msgid "Show details"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1241
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1265
 #: includes/admin/admin-functions.php:1265
 msgid "Hide details"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1274
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1298
 #: includes/admin/admin-functions.php:1298
 msgid "Buy Pro"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1343
+#: dist/registrations-for-the-events-calendar/includes/admin/admin-functions.php:1367
 #: includes/admin/admin-functions.php:1367
 msgid "Setup Instructions"
 msgstr ""
@@ -11614,6 +11610,11 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:565
 #: includes/admin/class-rtec-admin.php:565
 msgid "This will add a button to the event page that will allow attendees to send a cancel link by entering the email address they registered with."
+msgstr ""
+
+#: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:669
+#: includes/admin/class-rtec-admin.php:669
+msgid "Shown when the email address is not a valid format. Unknown emails still show the success message to avoid revealing who is registered."
 msgstr ""
 
 #: dist/registrations-for-the-events-calendar/includes/admin/class-rtec-admin.php:686
@@ -12477,17 +12478,17 @@ msgstr ""
 msgid "View in dashboard"
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:794
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:934
 #: includes/form/form-functions.php:934
 msgid "You're viewing this event while logged in."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:797
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:937
 #: includes/form/form-functions.php:937
 msgid "Your name and email are automatically filled in, and the system will detect if you've already registered for this event."
 msgstr ""
 
-#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:1028
+#: dist/registrations-for-the-events-calendar/includes/form/form-functions.php:1168
 #: includes/form/form-functions.php:1168
 msgid "I am not a robot"
 msgstr ""
@@ -12846,8 +12847,4 @@ msgstr ""
 #: dist/registrations-for-the-events-calendar/includes/utils/class-rtec-placeholders.php:267
 #: includes/utils/class-rtec-placeholders.php:267
 msgid "Link to view this registration in the dashboard (notification email only)."
-msgstr ""
-
-#: includes/admin/class-rtec-admin.php:669
-msgid "Shown when the email address is not a valid format. Unknown emails still show the success message to avoid revealing who is registered."
 msgstr ""
