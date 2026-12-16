@@ -5,6 +5,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
+ * Encodes square brackets in escaped output as an extra security measure.
+ *
+ * @param string $escaped_text Text that has already been escaped for its context.
+ *
+ * @since 3.2.5
+ *
+ * @return string
+ */
+function rtec_encode_shortcode_brackets( $escaped_text ) {
+	return str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), (string) $escaped_text );
+}
+
+/**
  * Default/fallback meta for an event (used when the event no longer exists).
  *
  * @param int|string $id Event ID.

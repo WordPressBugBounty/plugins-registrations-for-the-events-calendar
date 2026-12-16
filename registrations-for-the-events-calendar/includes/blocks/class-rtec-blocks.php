@@ -447,7 +447,12 @@ class RTEC_Blocks {
 		if ( $event_id ) {
 			$shortcode_settings = 'event=' . $event_id . ' ' . $shortcode_settings;
 		}
-		$return .= do_shortcode( '[rtec-registration-form ' . $shortcode_settings . ']' );
+		// Call the shortcode handler directly. do_shortcode() would turn encoded brackets
+		// in visitor-supplied values back into [ and ] before the_content's shortcode pass.
+		$atts = shortcode_parse_atts( $shortcode_settings );
+		$atts = is_array( $atts ) ? $atts : array();
+
+		$return .= rtec_the_registration_form_shortcode( $atts );
 		return $return;
 	}
 
@@ -498,8 +503,13 @@ class RTEC_Blocks {
 			return '';
 		}
 		$showheader = ! empty( $attr['showheader'] );
-		$shortcode  = '[rtec-attendee-list event=' . $event_id . ' showheader="' . ( $showheader ? 'true' : 'false' ) . '"]';
-		return do_shortcode( $shortcode );
+		// Call the shortcode handler directly (see get_form_html()).
+		return rtec_the_attendee_list_shortcode(
+			array(
+				'event'      => $event_id,
+				'showheader' => $showheader ? 'true' : 'false',
+			)
+		);
 	}
 
 	/**

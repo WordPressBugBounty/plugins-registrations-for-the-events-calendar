@@ -1975,19 +1975,19 @@ endforeach;
 			if ( $selected == '60' ) {
 				echo 'selected="selected"';}
 			?>
-				><?php esc_attr_e( 'Minutes' ); ?></option>
+				><?php esc_html_e( 'Minutes', 'registrations-for-the-events-calendar' ); ?></option>
 			<option value="3600" 
 			<?php
 			if ( $selected == '3600' ) {
 				echo 'selected="selected"';}
 			?>
-				><?php esc_attr_e( 'Hours' ); ?></option>
+				><?php esc_html_e( 'Hours', 'registrations-for-the-events-calendar' ); ?></option>
 			<option value="86400" 
 			<?php
 			if ( $selected == '86400' ) {
 				echo 'selected="selected"';}
 			?>
-				><?php esc_attr_e( 'Days' ); ?></option>
+				><?php esc_html_e( 'Days', 'registrations-for-the-events-calendar' ); ?></option>
 		</select>
 		<span><?php esc_html_e( 'before event start time', 'registrations-for-the-events-calendar' ); ?></span>
 		<?php
@@ -2030,7 +2030,7 @@ endforeach;
 					<label><?php esc_html_e( 'Template', 'registrations-for-the-events-calendar' ); ?>:</label>
 					<br>
 					<input name="<?php echo $args['option'] . '[' . $args['name'] . '_template]'; ?>" type="text" class="regular-text" value="<?php echo esc_attr( $template ); ?>">
-					<br/><a class="rtec-tooltip-link" href="JavaScript:void(0);"><?php esc_html_e( 'Templates' ); ?></a>
+					<br/><a class="rtec-tooltip-link" href="JavaScript:void(0);"><?php esc_html_e( 'Templates', 'registrations-for-the-events-calendar' ); ?></a>
 					<span class="rtec-tooltip-table rtec-tooltip">
 						<span class="rtec-col-1">{num}</span><span class="rtec-col-2"><?php esc_html_e( 'Number of attendees', 'registrations-for-the-events-calendar' ); ?></span>
 						<span class="rtec-col-1">{max}</span><span class="rtec-col-2"><?php esc_html_e( 'Maximum number of attendees', 'registrations-for-the-events-calendar' ); ?></span>

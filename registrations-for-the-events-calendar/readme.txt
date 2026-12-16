@@ -4,9 +4,9 @@ Contributors: roundupwp
 Support Website: https://roundupwp.com/support
 Tags: attendee management, event management, RSVP, the events calendar, event registration
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.2.4
+Stable tag: 3.2.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,14 @@ Yes. The Pro version supports online payments, offline payments, and flexible pr
 Go to the "Support" tab in the plugin settings and follow the links to support, setup guides, or feature requests.
 
 == Changelog ==
+= 3.2.5 =
+* Fix: Security hardening for the registration form and attendee list.
+* Fix: Under certain circumstances, registrations were accepted when registration was not available for an event.
+* Fix: Visitors now see the "registrations just filled up" message instead of a blank response if the event fills while they are submitting.
+* Fix: Attendee lists are no longer loaded for private, draft or password-protected events.
+* Fix: Resolved PHP warnings and a PHP 8.2 deprecation notice.
+* Tweak: Several admin labels can now be translated, and CSV export file names handle non-Latin event titles.
+
 = 3.2.4 =
 * Tweak: The admin header now uses static positioning so theme and plugin CSS no longer shift it, while the page layout stays the same.
 

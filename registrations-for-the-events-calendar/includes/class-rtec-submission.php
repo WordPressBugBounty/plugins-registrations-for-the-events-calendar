@@ -53,6 +53,13 @@ class RTEC_Submission {
 	public $custom_fields_label_name_pairs = array();
 
 	/**
+	 * Custom column keys for the form being submitted.
+	 *
+	 * @var array
+	 */
+	public $custom_columns = array();
+
+	/**
 	 * Get the one true instance of EDD_Register_Meta.
 	 *
 	 * @since  1.0

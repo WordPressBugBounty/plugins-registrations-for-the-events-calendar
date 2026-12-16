@@ -614,6 +614,20 @@ class RTEC_Form {
 		}
 	}
 
+	/**
+	 * Whether the event is accepting new registrations right now.
+	 *
+	 * @since 3.2.5
+	 *
+	 * @return bool
+	 */
+	public function is_accepting_registrations() {
+		return ! $this->registrations_are_disabled()
+			&& $this->registrations_available()
+			&& ! $this->registration_deadline_has_passed()
+			&& $this->registration_is_open();
+	}
+
 	public function registration_is_open() {
 		$event_meta = $this->event_meta;
 		if ( 'relative' === $event_meta['open_type'] ) {
@@ -1104,7 +1118,7 @@ class RTEC_Form {
 			?>
 		<div class="rtec-g-recaptcha" <?php echo $field_settings['data_atts_string']; ?>></div>
 		<?php elseif ( in_array( $field_settings['type'], array( 'text', 'number', 'tel', 'email' ), true ) ) : ?>
-		<input type="<?php echo esc_attr( $field_settings['type'] ); ?>" name="<?php echo esc_attr( $field_settings['field_name'] ); ?>" value="<?php echo esc_attr( wp_unslash( $field_settings['value'] ) ); ?>"<?php echo $field_settings['placeholder']; ?> class="rtec-field-input" id="<?php echo esc_attr( $field_settings['field_name'] ); ?>"<?php echo $field_settings['data_atts_string']; ?> />
+		<input type="<?php echo esc_attr( $field_settings['type'] ); ?>" name="<?php echo esc_attr( $field_settings['field_name'] ); ?>" value="<?php echo rtec_encode_shortcode_brackets( esc_attr( wp_unslash( $field_settings['value'] ) ) ); ?>"<?php echo $field_settings['placeholder']; ?> class="rtec-field-input" id="<?php echo esc_attr( $field_settings['field_name'] ); ?>"<?php echo $field_settings['data_atts_string']; ?> />
 	<?php elseif ( $field_settings['type'] === 'select' ) : ?>
 		<select type="select" name="<?php echo esc_attr( $field_settings['field_name'] ); ?>" class="rtec-field-input" id="<?php echo esc_attr( $field_settings['field_name'] ); ?>"<?php echo $field_settings['data_atts_string']; ?>>
 			<?php foreach ( $field_settings['meta']['options'] as $option ) : ?>
@@ -1485,10 +1499,10 @@ class RTEC_Form {
 			$single_html = '<span class="rtec-attendee">';
 
 			if ( isset( $registrant['first_name'] ) ) {
-				$single_html .= esc_html( wp_unslash( $registrant['first_name'] ) ) . ' ';
+				$single_html .= rtec_encode_shortcode_brackets( esc_html( wp_unslash( $registrant['first_name'] ) ) ) . ' ';
 			}
 			if ( isset( $registrant['last_name'] ) ) {
-				$single_html .= esc_html( wp_unslash( $registrant['last_name'] ) ) . ' ';
+				$single_html .= rtec_encode_shortcode_brackets( esc_html( wp_unslash( $registrant['last_name'] ) ) ) . ' ';
 			}
 
 			$single_html .= '</span>';

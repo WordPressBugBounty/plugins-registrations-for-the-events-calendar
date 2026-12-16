@@ -19,13 +19,13 @@ if ( ! class_exists( 'Registrations_For_The_Events_Calendar_Pro' ) ) {
 		delete_transient( 'rtec_onboarding_success_event_id' );
 		delete_transient( 'rtec_onboarding_success_event_url' );
 
-		$table_name = esc_sql( $wpdb->prefix . 'postmeta' );
-		$result     = $wpdb->query(
-			"
-	    DELETE
-	    FROM $table_name
-	    WHERE `meta_key` LIKE ('%_RTEC%')
-	    "
+		// Only RTEC's own keys (all start with _RTEC or _rtec). "_" is a LIKE wildcard, so it is escaped.
+		$wpdb->query(
+			$wpdb->prepare(
+				"DELETE FROM {$wpdb->postmeta} WHERE meta_key LIKE %s OR meta_key LIKE %s",
+				$wpdb->esc_like( '_RTEC' ) . '%',
+				$wpdb->esc_like( '_rtec' ) . '%'
+			)
 		);
 	}
 

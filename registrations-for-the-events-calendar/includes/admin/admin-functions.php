@@ -889,7 +889,7 @@ function rtec_event_csv() {
 			array_map( 'stripslashes', $labels ),
 		);
 
-		$file_name = str_replace( ' ', '-', substr( $event_meta['title'], 0, 10 ) ) . '_' . str_replace( ' ', '-', substr( $venue_title, 0, 10 ) ) . '_' . date_i18n( 'm.d', strtotime( $event_meta['start_date'] ) );
+		$file_name = str_replace( ' ', '-', mb_substr( $event_meta['title'], 0, 10 ) ) . '_' . str_replace( ' ', '-', mb_substr( $venue_title, 0, 10 ) ) . '_' . date_i18n( 'm.d', strtotime( $event_meta['start_date'] ) );
 
 		rtec_send_csv_download_headers( $file_name );
 

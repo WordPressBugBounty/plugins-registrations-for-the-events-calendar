@@ -34,7 +34,10 @@ function rtec_the_registration_form( $atts = array() ) {
 	$fields_atts = $form->get_field_attributes();
 	$event_meta  = $form->get_event_meta();
 
-	if ( $rtec->submission != null && $event_meta['post_id'] === (int) $_POST['rtec_event_id'] ) {
+	if ( $rtec->submission != null
+		&& isset( $_POST['rtec_event_id'] )
+		&& $event_meta['post_id'] === (int) $_POST['rtec_event_id']
+		&& $form->is_accepting_registrations() ) {
 
 		$submission = $rtec->submission->instance();
 		$submission->set_field_attributes( $fields_atts );
@@ -233,7 +236,7 @@ require_once rtec_plugin_path( 'includes/class-rtec-submission.php' );
 	$submission = new RTEC_Submission();
 	$form       = new RTEC_Form();
 
-	$event_id = (int) $_POST['rtec_event_id'];
+	$event_id = isset( $_POST['rtec_event_id'] ) ? (int) $_POST['rtec_event_id'] : 0;
 
 	if ( ! is_post_publicly_viewable( $event_id ) && ! current_user_can( 'edit_post', $event_id ) ) {
         die( 'You cannot register for this event' );
@@ -247,24 +250,28 @@ require_once rtec_plugin_path( 'includes/class-rtec-submission.php' );
 	$submission->set_field_attributes( $fields_atts );
 	$raw_data = $submission->validate_input( $_POST );
 
-	if ( $submission->has_errors() ) {
+	if ( ! $form->registrations_available() || ! $submission->attendance_limit_not_reached() ) {
+		$status = 'filled';
+	} elseif ( ! $form->is_accepting_registrations() ) {
+		$status = 'closed';
+	} elseif ( $submission->has_errors() ) {
 		$status = 'form';
-	} elseif ( $submission->attendance_limit_not_reached() && $form->current_user_can_register() ) {
-			$status = $submission->process_valid_submission( $raw_data );
+	} elseif ( ! $form->current_user_can_register() ) {
+		$status = 'login';
 	} else {
-		$status = 'full';
+		$status = $submission->process_valid_submission( $raw_data );
 	}
 
 	$status = apply_filters( 'rtec_the_submission_status', $status, $submission );
 
-	rtec_output_message_after_submit( $status, $submission );
+	rtec_output_message_after_submit( $status, $submission, $form );
 
 	die();
 }
 add_action( 'wp_ajax_nopriv_rtec_process_form_submission', 'rtec_process_form_submission' );
 add_action( 'wp_ajax_rtec_process_form_submission', 'rtec_process_form_submission' );
 
-function rtec_output_message_after_submit( $status, $submission ) {
+function rtec_output_message_after_submit( $status, $submission, $form = null ) {
 	global $rtec_options;
 
 	$message_html = '';
@@ -307,6 +314,10 @@ function rtec_output_message_after_submit( $status, $submission ) {
 		}
 
 		$message_html = apply_filters( 'rtec_successful_submission_message', $message_html, $submission, $status );
+	} elseif ( $status === 'closed' && $form ) {
+		$message_html = $form->registrations_closed_message();
+	} elseif ( $status === 'login' && $form ) {
+		$message_html = $form->please_log_in_html();
 	} else {
 		$message_html = apply_filters( 'rtec_submission_' . $status, $message_html, $submission, $status );
 	}
@@ -322,8 +333,9 @@ function rtec_output_message_after_submit( $status, $submission ) {
 function rtec_registrant_check_for_duplicate_email() {
 	require_once rtec_plugin_path( 'includes/class-rtec-db.php' );
 
-	$email    = is_email( $_POST['email'] ) ? sanitize_email( $_POST['email'] ) : false;
-	$event_id = (int) $_POST['event_id'];
+	$email    = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+	$email    = is_email( $email ) ? $email : false;
+	$event_id = isset( $_POST['event_id'] ) ? (int) $_POST['event_id'] : 0;
 
 	$is_duplicate = false;
 
@@ -359,7 +371,13 @@ add_action( 'wp_ajax_rtec_registrant_check_for_duplicate_email', 'rtec_registran
 function rtec_refresh_event_info() {
 
 	$rtec     = RTEC();
-	$event_id = (int) $_POST['event_id'];
+	$event_id = isset( $_POST['event_id'] ) ? (int) $_POST['event_id'] : 0;
+
+	if ( ! $event_id
+		|| ( ! is_post_publicly_viewable( $event_id ) && ! current_user_can( 'edit_post', $event_id ) )
+		|| post_password_required( $event_id ) ) {
+		wp_send_json_error();
+	}
 
 	$event_meta = rtec_get_event_meta( $event_id );
 
